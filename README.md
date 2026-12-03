@@ -7,6 +7,8 @@
 [<img src="https://skillicons.dev/icons?i=devto">](https://dev.to/harsh-joshi)
 [<img src="https://skillicons.dev/icons?i=twitter">](https://x.com/decent_geek)
 
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=GAM3RG33K&theme=0)](https://git-wrapped.com/profiles/GAM3RG33K)
+
 ## [Portfolio 🔗](https://harshjoshi.dev/)
 
 ## About Me
